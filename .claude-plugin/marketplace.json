@@ -1,0 +1,11 @@
+{
+  "name": "doprecyzuj",
+  "owner": { "name": "seler" },
+  "plugins": [
+    {
+      "name": "doprecyzuj",
+      "source": "./",
+      "description": "Turns a vague or dictated request, also in a field you do not know, into the right result or a solid prompt."
+    }
+  ]
+}
