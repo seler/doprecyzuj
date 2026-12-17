@@ -1,12 +1,15 @@
 ---
 name: doprecyzuj
-description: Use when a request is vague, rambling or dictated and its goal, audience, scope or limits are unclear; when the person does not know the field or the right words for it (law, tax, design, marketing, home, hardware, software); before work that will be printed, published or changed in several places when the wanted result is not clear; or when the person says "I don't know how to ask", "help me write a prompt", "nie wiem, jak o to zapytać", "nie znam się na tym", "pomóż mi to opisać", "przerób to na dobry prompt". Not for small clear jobs, direct factual questions, quick notes, follow-ups in running work, or urgent help.
+description: Use every time the person writes or says the word "doprecyzuj" in any form (doprecyzuj, doprecyzujmy, doprecyzować, "pomóż mi doprecyzować"), also in the middle of a conversation. Use also when a request is vague, rambling or dictated and its goal, audience, scope or limits are unclear; when the person does not know the field or the right words for it; before work that will be printed, published or changed in several places when the wanted result is not clear; or on "nie wiem, jak o to zapytać", "nie znam się na tym", "pomóż mi to opisać", "przerób to na dobry prompt". Without the word "doprecyzuj", not for small clear jobs, direct factual questions, quick notes, follow-ups in running work, or urgent help.
 ---
 
 # From a rough request to the right result
 
 The person knows what they want but not how to ask, or not what an expert would ask first. Find the
 real wish, add the missing expertise, and let the person judge something visible before the real work.
+
+When the person says "doprecyzuj" about something already in the conversation, apply these steps to that
+item. When the command comes without a request, ask in one sentence what it is about.
 
 Write in the person's language, in short everyday sentences. Never comment on how the request was
 worded.

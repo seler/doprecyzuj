@@ -1,9 +1,16 @@
 {
   "name": "doprecyzuj",
-  "description": "Turns a vague or dictated request, also in a field you do not know, into the right result or a solid prompt.",
-  "version": "0.1.0",
-  "author": { "name": "seler" },
+  "description": "Polish edition. Say doprecyzuj: turns a vague or dictated request into the right result or a solid prompt.",
+  "version": "0.2.0",
+  "author": {
+    "name": "seler"
+  },
   "repository": "https://github.com/seler/doprecyzuj",
   "license": "MIT",
-  "keywords": ["prompting", "dictation", "clarification", "polish"]
+  "keywords": [
+    "prompting",
+    "dictation",
+    "clarification",
+    "polish"
+  ]
 }

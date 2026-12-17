@@ -1,0 +1,15 @@
+{
+  "name": "specify",
+  "description": "English edition. Turns a vague or dictated request, also in a field you do not know, into the right result or a solid prompt.",
+  "version": "0.2.0",
+  "author": {
+    "name": "seler"
+  },
+  "repository": "https://github.com/seler/doprecyzuj",
+  "license": "MIT",
+  "keywords": [
+    "prompting",
+    "dictation",
+    "clarification"
+  ]
+}

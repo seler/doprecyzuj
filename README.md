@@ -3,6 +3,8 @@
 *Polish for "make it precise".* A skill for Claude that helps when you know what you want, but not how
 to ask for it, or not what an expert in that field would ask first.
 
+Two editions with the same method: **`specify`** for English and **`doprecyzuj`** for Polish.
+
 [Po polsku](#po-polsku)
 
 ## What it does
@@ -24,26 +26,29 @@ Claude Code:
 
 ```
 /plugin marketplace add seler/doprecyzuj
-/plugin install doprecyzuj@doprecyzuj
+/plugin install specify@doprecyzuj
 ```
+
+For the Polish edition install `doprecyzuj@doprecyzuj` instead.
 
 Claude desktop app and claude.ai:
 
 1. In the sidebar open **Plugins** (or **Customize**, then **Plugins**).
 2. Select **Add**, then **Add marketplace**, and enter `seler/doprecyzuj`.
-3. Open `doprecyzuj` in the list and select **Add**.
+3. Open `specify` (or `doprecyzuj` for Polish) in the list and select **Add**.
 4. Start a new conversation.
 
 ## Use
 
 ```
-/doprecyzuj:doprecyzuj I want a sign for my studio door, something nice
+/specify I want a sign for my studio door, something nice
 ```
 
-Claude can also start it on its own when a request is vague. To make that more likely, add this line to
+If another command has the same name, use `/specify:specify`. You can also say "specify this" or "help me
+specify". Claude can start it on its own when a request is vague. To make that more likely, add this line to
 your own Claude instructions:
 
-> At the start of new work, and whenever we misunderstand each other, use the skill `doprecyzuj`.
+> At the start of new work, and whenever we misunderstand each other, use the skill `specify`.
 
 ## How well it works
 
@@ -59,8 +64,10 @@ Skill dla Claude na sytuacje, gdy wiesz, czego chcesz, ale nie wiesz, jak o to p
 się na temacie. Piszesz lub dyktujesz po swojemu. Claude najpierw sam sprawdza, co się da, zadaje kilka
 prostych pytań, pokazuje próbkę i dopiero potem kończy pracę. Małe, jasne sprawy robi od razu, bez pytań.
 
+Wpisz `/doprecyzuj` i swoją prośbę albo po prostu użyj w rozmowie słowa „doprecyzuj”:
+
 ```
-/doprecyzuj:doprecyzuj chcę podnieść ceny od stycznia, co muszę zmienić
+/doprecyzuj chcę podnieść ceny od stycznia, co muszę zmienić
 ```
 
 ## License

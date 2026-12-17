@@ -1,11 +1,18 @@
 {
   "name": "doprecyzuj",
-  "owner": { "name": "seler" },
+  "owner": {
+    "name": "seler"
+  },
   "plugins": [
     {
       "name": "doprecyzuj",
       "source": "./",
-      "description": "Turns a vague or dictated request, also in a field you do not know, into the right result or a solid prompt."
+      "description": "Polish edition. Say doprecyzuj: turns a vague or dictated request into the right result or a solid prompt."
+    },
+    {
+      "name": "specify",
+      "source": "./plugins/specify",
+      "description": "English edition. Turns a vague or dictated request, also in a field you do not know, into the right result or a solid prompt."
     }
   ]
 }
